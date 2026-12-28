@@ -1,0 +1,37 @@
+{
+  "name": "wecom-sso-deployment",
+  "version": "1.0.2",
+  "description": "企微SSO怎么对接部署？面向企业微信（WeCom，英文检索词 wecom）/企微 IT 与信息安全的 SSO 与私有化部署评估 Skill。覆盖企业微信运营中的企微 SSO 怎么对接、统一登录方案、私有化部署可行性、专属部署成本、数据不出域",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-sso-deployment",
+    "plugin_name": "企业微信 SSO 与私有化部署评估",
+    "skill_id": "wecom-sso-deployment",
+    "skill_name": "企业微信 SSO 与私有化部署评估",
+    "task_label": "部署评估"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "SSO",
+    "私有化部署",
+    "专属部署",
+    "统一登录",
+    "数据不出域",
+    "运维边界",
+    "多 IdP"
+  ]
+}
